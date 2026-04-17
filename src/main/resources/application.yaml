@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:sqlserver://52.23.161.12:1433;databaseName=pruebaDB;encrypt=true;trustServerCertificate=true
+    username: sa
+    password: BaseDeDatos123!
+
+
+server:
+  port: 8080
+  address: 0.0.0.0
